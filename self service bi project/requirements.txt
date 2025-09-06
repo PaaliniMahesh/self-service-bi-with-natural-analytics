@@ -1,0 +1,27 @@
+# Web Interface
+streamlit
+
+# Database
+sqlite3  # Note: Included in Python's standard library, no need to install separately
+
+# Data Handling
+pandas
+python-dotenv
+
+# Date & Time (standard library)
+# datetime - built-in, no installation required
+
+# File & OS Management (standard library)
+# os - built-in
+# io - built-in
+# tempfile - built-in
+
+# Google Generative AI
+google-generativeai
+
+# Plotting & Visualization
+matplotlib
+plotly
+
+# Regex (standard library)
+# re - built-in
